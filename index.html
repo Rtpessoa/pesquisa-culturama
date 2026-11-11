@@ -1,11 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pesquisa Culturama</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Pesquisa online</h1>
+    </header>
+    <section>
+        <form>
+            <label for="userName">Nome</label>
+            <input type="text" name="userName" required>
+
+            <label for="userAge">Idade</label>
+            <input type="number" name="userAge" placeholder="age" min="12" max="100" required>
+
+            <label for="birthDate" name="birthDate">Data de nascimento</label>
+            <input type="date" name="birthDate">
+        
+            <label for="userEmail">Email</label>
+            <input type="email" name="userEmail" required>
+            
+            <label for="userPhoneNumber">Telefone</label>
+            <input type="tel" name="userPhoneNumber" pattern="[0-9]{2} [0-9]{5}-[0-9]{4}" placeholder="(xx) xxxxx-xxxx">
+        </form>
+    </section>
 </body>
 </html>
